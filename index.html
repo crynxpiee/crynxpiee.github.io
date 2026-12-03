@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Piee 🦋 — @crynxpiee · Cdrama Edits</title>
+<meta name="description" content="Semua tentang Piee (@crynxpiee): editan Cdrama paling baper, info drama terbaru, nonton di mana, dan link resmi TikTok & Instagram.">
+<style>
+  :root{
+    --bg:#0d0812; --panel:rgba(255,255,255,.045); --line:rgba(255,255,255,.11);
+    --txt:#fdf7f2; --mut:#cbb8c6; --pink:#ff5c8a; --rose:#ff8fab; --gold:#f2c14e; --violet:#8b5cf6; --teal:#2dd4bf;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{position:relative;background:var(--bg);color:var(--txt);font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px;position:relative;z-index:2}
+  /* aurora background */
+  .aurora{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+  .aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5}
+  .aurora .a1{width:520px;height:520px;background:#5b2144;top:-160px;left:-120px;animation:drift 16s ease-in-out infinite alternate}
+  .aurora .a2{width:460px;height:460px;background:#2b1650;bottom:-140px;right:-100px;animation:drift 20s ease-in-out infinite alternate-reverse}
+  .aurora .a3{width:300px;height:300px;background:#6d4a08;top:44%;left:58%;opacity:.28;animation:drift 24s ease-in-out infinite alternate}
+  @keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(70px,44px) scale(1.14)}}
+  /* interactive butterflies */
+  #bfly-layer{position:absolute;inset:0;z-index:40;pointer-events:none}
+  #bfly-back{position:absolute;inset:0;z-index:1;pointer-events:none}
+  .fly.back{opacity:.8;filter:blur(1.1px) drop-shadow(0 3px 6px rgba(0,0,0,.35))}
+  .perch{position:absolute;top:-14px;left:12px;font-size:22px;z-index:6;pointer-events:none;animation:sway 3.4s ease-in-out infinite;line-height:1}
+  .perch i{font-style:normal;display:inline-block;animation:flap .5s ease-in-out infinite alternate}
+  .perch.in{top:8px;left:auto;right:10px}
+  @keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(6deg) translateY(-2px)}}
+
+  .fly{position:absolute;left:0;top:0;font-size:27px;pointer-events:auto;cursor:pointer;user-select:none;-webkit-user-select:none;will-change:transform;filter:drop-shadow(0 4px 9px rgba(0,0,0,.45));line-height:1}
+  .fly .w{display:inline-block;animation:flap .26s ease-in-out infinite alternate}
+  @keyframes flap{from{transform:scaleX(1) rotate(-4deg)}to{transform:scaleX(.5) rotate(4deg)}}
+  .burst{position:absolute;z-index:41;pointer-events:none;font-size:14px;line-height:1}
+  .phrase{position:absolute;z-index:42;pointer-events:none;background:rgba(20,10,22,.93);border:1px solid var(--rose);color:#ffd9e4;font-weight:700;font-size:13.5px;padding:7px 13px;border-radius:999px;white-space:nowrap;transform:translate(-50%,-50%)}
+  #catchpill{position:fixed;right:14px;bottom:14px;z-index:61;background:rgba(10,8,14,.88);border:1px solid var(--rose);color:#ffd9e4;padding:8px 15px;border-radius:999px;font-size:13.5px;font-weight:700;backdrop-filter:blur(4px)}
+  /* watermark */
+  .wm{position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.05}
+  .wm span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-45deg);font-size:110px;font-weight:900;letter-spacing:8px;color:#fff;white-space:nowrap}
+  .badge{position:fixed;left:14px;bottom:14px;z-index:61;background:rgba(10,8,14,.85);border:1px solid var(--line);color:var(--mut);font-size:12px;padding:7px 12px;border-radius:999px;backdrop-filter:blur(4px)}
+  /* hero */
+  .hero{padding:74px 0 30px;text-align:center;position:relative}
+  .avatar{width:118px;height:118px;margin:0 auto 18px;border-radius:50%;padding:4px;background:conic-gradient(from 120deg,var(--pink),var(--gold),var(--violet),var(--teal),var(--pink));animation:spin 9s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .avatar .in{width:100%;height:100%;border-radius:50%;background:#1b1020;display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:900;color:var(--rose);animation:spin 9s linear infinite reverse}
+  .hero h1{font-size:clamp(38px,7vw,58px);font-weight:900;line-height:1.05}
+  .hero h1 .grad{background:linear-gradient(92deg,var(--rose),var(--gold) 55%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .handle{color:var(--rose);font-weight:700;font-size:18px;margin-top:4px}
+  .bio{color:var(--mut);max-width:520px;margin:14px auto 6px;font-size:16.5px}
+  .rule{display:inline-block;margin-top:12px;background:rgba(224,52,43,.14);border:1px solid rgba(255,92,138,.45);color:#ffb3c2;font-size:13.5px;font-weight:700;padding:7px 16px;border-radius:999px}
+  .stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:15px 22px;min-width:138px;backdrop-filter:blur(6px)}
+  .stat b{display:block;font-size:23px}
+  .stat small{color:var(--mut);font-size:12px}
+  .stat{position:relative}
+  .stats{margin-top:44px}
+  .stat.igcard{background:linear-gradient(160deg,rgba(240,148,51,.20),rgba(220,39,103,.16) 55%,rgba(188,24,136,.10))}
+  .stat.igcard2{background:linear-gradient(160deg,rgba(139,92,246,.22),rgba(188,24,136,.10))}
+  .stat.ttcard{background:linear-gradient(160deg,rgba(0,0,0,.8),rgba(37,244,238,.08) 55%,rgba(254,44,85,.12))}
+  .plogo{position:absolute;top:-15px;left:50%;transform:translateX(-50%);width:31px;height:31px;border-radius:9px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(0,0,0,.45)}
+  .plogo svg{width:18px;height:18px}
+  .plogo.iglogo{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+  .plogo.ttlogo{background:#000;border:1px solid #3a3a3a;font-size:16px;color:#fff;text-shadow:1.5px 1.5px 0 #fe2c55,-1.5px -1.5px 0 #25f4ee}
+  .plogo.goldlogo{background:linear-gradient(135deg,#f2c14e,#e8930c);color:#231a00;font-size:15px;font-weight:900}
+  /* social hub */
+  .hub{display:grid;gap:12px;max-width:560px;margin:36px auto 0}
+  .hub a{display:flex;align-items:center;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:15px 20px;backdrop-filter:blur(6px);transition:.22s;text-align:left}
+  .hub a:hover{transform:translateY(-3px) scale(1.01);border-color:var(--rose);box-shadow:0 14px 34px rgba(255,92,138,.18)}
+  .hub .ic{width:44px;height:44px;flex:none;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;color:#fff}
+  .ig .ic{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+  .tt .ic{background:#000;border:1px solid #3a3a3a}
+  .lt .ic{background:#43e660;color:#0c2b12}
+  .hub b{font-size:16.5px;display:block;line-height:1.25}
+  .hub small{color:var(--mut);font-size:13px}
+  .hub .go{margin-left:auto;color:var(--rose);font-size:20px}
+  /* marquee */
+  .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:13px 0;margin-top:56px;background:rgba(255,255,255,.02)}
+  .marquee .track{display:flex;gap:40px;white-space:nowrap;font-weight:800;letter-spacing:2px;font-size:13.5px;color:var(--mut);animation:scroll 28s linear infinite;width:max-content}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+  section{padding:66px 0 6px}
+  .kicker{color:var(--gold);font-weight:800;letter-spacing:3px;font-size:12.5px;text-transform:uppercase;text-align:center}
+  h2{font-size:clamp(27px,4.6vw,40px);font-weight:900;text-align:center;margin:10px auto 12px;max-width:720px;line-height:1.15}
+  .sub{color:var(--mut);text-align:center;max-width:600px;margin:0 auto 40px}
+  /* edits grid */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}}
+  .card{position:relative;display:block;background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.25s;backdrop-filter:blur(6px)}
+  .card:hover{transform:translateY(-5px);border-color:var(--rose);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+  .thumb{aspect-ratio:9/10.5;display:flex;flex-direction:column;justify-content:flex-end;padding:15px;position:relative}
+  .thumb .play{position:absolute;top:13px;right:13px;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;font-size:13px}
+  .thumb .cm{position:absolute;top:13px;left:13px;background:rgba(0,0,0,.55);padding:3px 9px;border-radius:6px;font-size:12px;font-weight:700}
+  .thumb p{font-size:16.5px;font-weight:700;line-height:1.3}
+  .t1{background:linear-gradient(165deg,#3d0f2e,#7a1f3d 55%,#e0342b)}
+  .t2{background:linear-gradient(165deg,#131a3a,#3b2a7a 55%,#7a5cff)}
+  .t3{background:linear-gradient(165deg,#0b2a4a,#12607a 55%,#2fbf71)}
+  .t4{background:linear-gradient(165deg,#2a1a05,#7a5410 55%,#e8b33c)}
+  .t5{background:linear-gradient(165deg,#26060a,#6e1423 55%,#ff7847)}
+  .t6{background:linear-gradient(165deg,#06231c,#0e5c46 55%,#39d0ba)}
+  .embed{background:#150a18}
+  .embed iframe{width:100%;height:505px;display:block;border:0}
+  @media(max-width:560px){.embed iframe{height:530px}}
+  .meta{display:flex;justify-content:space-between;padding:12px 15px;font-size:12.5px;color:var(--mut)}
+  .meta b{color:var(--rose)}
+  /* spotlight */
+  .spot{background:linear-gradient(150deg,rgba(255,92,138,.13),rgba(139,92,246,.10));border:1px solid rgba(255,92,138,.35);border-radius:22px;padding:38px 30px;text-align:center}
+  .spot h3{font-size:clamp(24px,4vw,34px);font-weight:900}
+  .spot .cast{color:var(--rose);font-weight:700;margin-top:6px}
+  .spot p{color:var(--mut);max-width:560px;margin:14px auto 22px}
+  .chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .chip{border:1px solid var(--line);background:rgba(0,0,0,.3);border-radius:999px;padding:8px 18px;font-weight:700;font-size:14px}
+  .chip.hot{border-color:var(--gold);color:var(--gold)}
+  a.chip{transition:.18s;cursor:pointer}
+  a.chip:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px);box-shadow:0 8px 20px rgba(242,193,78,.15)}
+  a.chip:active{transform:scale(1.09)}
+  .stat{cursor:pointer;transition:transform .35s cubic-bezier(.34,1.8,.64,1),box-shadow .35s}
+  .stat:hover{transform:translateY(-4px)}
+  .stat:active{transform:scale(1.08);box-shadow:0 22px 46px rgba(0,0,0,.55)}
+  .hub a:active{transform:scale(1.03)}
+  /* drama list */
+  .dramas{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:720px){.dramas{grid-template-columns:1fr}}
+  .drama{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;gap:16px;align-items:center;backdrop-filter:blur(6px)}
+  .drama .no{font-size:30px;font-weight:900;color:var(--pink);min-width:44px}
+  .drama h3{font-size:17.5px;line-height:1.3}
+  .drama p{color:var(--mut);font-size:13.5px}
+  .drama .views{margin-left:auto;text-align:right;flex:none}
+  .drama .views b{display:block;color:var(--gold);font-size:17px}
+  .drama .views small{color:var(--mut);font-size:11.5px}
+  /* business */
+  .biz{max-width:640px;margin:0 auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:32px;text-align:center;backdrop-filter:blur(6px)}
+  .biz p{color:var(--mut);margin:10px 0 22px}
+  .btn{display:inline-block;background:linear-gradient(92deg,var(--pink),#e0342b);color:#fff;font-weight:800;padding:13px 26px;border-radius:12px;font-size:15.5px;transition:.2s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,92,138,.3)}
+  footer{padding:56px 0 84px;text-align:center;color:var(--mut);font-size:13.5px}
+  footer a{color:var(--rose);font-weight:700}
+</style>
+</head>
+<body>
+<div class="aurora"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+<div id="bfly-back"></div>
+<div id="bfly-layer"></div>
+<div id="catchpill">🦋 Tangkap kupu-kupunya!</div>
+<div class="hero">
+  <div class="wrap">
+    <div class="avatar"><div class="in"><img src="data:image/jpeg;base64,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" alt="Foto profil Piee — @crynxpiee" style="width:100%;height:100%;border-radius:50%;object-fit:cover;display:block"></div></div>
+    <h1>Piee <span class="grad">🦋</span></h1>
+    <div class="handle">@crynxpiee · Cdrama 🇨🇳</div>
+    <span class="rule">❗ Don't reupload my video — hargai editornya, ya.</span>
+    <div style="margin-top:13px;color:var(--mut);font-size:13px">Psst… pencet layar di mana aja, kupu-kupunya bakal nyamperin. Tangkap kalau bisa! 🦋</div>
+    <div class="stats">
+      <div class="stat igcard"><span class="perch"><i>🦋</i></span><span class="plogo iglogo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.2" fill="#fff" stroke="none"/></svg></span><b>20,6 RB</b><small>Followers Instagram</small></div>
+      <div class="stat igcard2"><span class="perch"><i>🦋</i></span><span class="plogo iglogo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.2" fill="#fff" stroke="none"/></svg></span><b>163</b><small>Postingan edit</small></div>
+      <div class="stat ttcard"><span class="perch"><i>🦋</i></span><span class="plogo ttlogo">♪</span><b>2 JT+</b><small>Views video TikTok teratas</small></div>
+      <div class="stat"><span class="perch"><i>🦋</i></span><span class="plogo goldlogo">✦</span><b>Tiap hari</b><small>Edit baru tayang</small></div>
+    </div>
+
+    <div class="hub">
+      <a class="tt" href="https://www.tiktok.com/@crynxpiee" target="_blank" rel="noopener"><span class="ic">♪</span><span><b>TikTok — @crynxpiee</b><small>Edit full &amp; paling viral ada di sini</small></span><span class="go">→</span></a>
+      <a class="ig" href="https://www.instagram.com/crynxpiee" target="_blank" rel="noopener"><span class="ic">◎</span><span><b>Instagram — @crynxpiee</b><small>Reels harian &amp; info drama terbaru</small></span><span class="go">→</span></a>
+    </div>
+  </div>
+</div>
+
+<div class="marquee"><div class="track">
+  <span>PAID PROMOTE ✦ ENDORSE ✦ OPEN ORDER ✦ JASA EDIT VIDEO ✦ COLLAB ✦ BRAND DEAL ✦&nbsp;</span>
+  <span>PAID PROMOTE ✦ ENDORSE ✦ OPEN ORDER ✦ JASA EDIT VIDEO ✦ COLLAB ✦ BRAND DEAL ✦&nbsp;</span>
+</div></div>
+
+<section id="edit">
+  <div class="wrap">
+    <div class="kicker">Edit Terbaru</div>
+    <h2>Baru tayang di Instagram Piee</h2>
+    <p class="sub">Video aslinya — bisa langsung diputar di sini. Tiga edit dengan interaksi tertinggi di Instagram Piee.</p>
+    <div class="grid">
+      <div class="card"><span class="perch in" style="animation-delay:-0.0s"><i>🦋</i></span><div class="embed"><iframe src="https://www.instagram.com/reel/Dev2sFitptR/embed" loading="lazy" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true" title="Reel @crynxpiee — Mba Xiwei langganan ditarik naik ke kuda"></iframe></div><div class="meta"><span>Where The Mask Ends</span><b>2.604 likes · 💬 28</b></div></div>
+      <div class="card"><span class="perch in" style="animation-delay:-0.7s"><i>🦋</i></span><div class="embed"><iframe src="https://www.instagram.com/reel/De8wcgsByDN/embed" loading="lazy" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true" title="Reel @crynxpiee — Salah cari musuh sih"></iframe></div><div class="meta"><span>Where The Mask Ends</span><b>Yan An &amp; Tian Xiwei · 💬 26</b></div></div>
+      <div class="card"><span class="perch in" style="animation-delay:-1.4s"><i>🦋</i></span><div class="embed"><iframe src="https://www.instagram.com/reel/De9iQGtpbcr/embed" loading="lazy" frameborder="0" scrolling="no" allowtransparency="true" allowfullscreen="true" title="Reel @crynxpiee — Kan bukan siapa-siapa"></iframe></div><div class="meta"><span>Where The Mask Ends</span><b>Youku &amp; Netflix · 💬 22</b></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">Info Dracin</div>
+    <h2>Drama lain yang pernah diedit Piee</h2>
+    <p class="sub">Judul-judul yang editannya meledak — lengkap dengan tempat nonton resminya.</p>
+    <div class="dramas">
+      <div class="drama"><span class="perch"><i>🦋</i></span><div class="no">01</div><div><h3>Generation to Generation</h3><p>Zhou Yiran &amp; Li Yunrui · kisah tragis 5 tahun dikurung</p></div><div class="views"><b>2 JT</b><small>views TikTok</small></div></div>
+      <div class="drama"><span class="perch" style="left:auto;right:14px;font-size:19px;animation-delay:-1.1s"><i>🦋</i></span><div class="no">02</div><div><h3>Overdo (2026)</h3><p>Zhang Linghe &amp; Wang Churan · iQIYI &amp; WeTV</p></div><div class="views"><b>18 RB</b><small>likes IG</small></div></div>
+      <div class="drama"><span class="perch" style="font-size:25px;animation-delay:-2s"><i>🦋</i></span><div class="no">03</div><div><h3>Never Ending Summer</h3><p>Zhou Keyu &amp; Bao Shangen · cowok gentleman idaman</p></div><div class="views"><b>97 RB</b><small>likes IG</small></div></div>
+      <div class="drama"><span class="perch" style="left:auto;right:20px;font-size:21px;animation-delay:-.6s"><i>🦋</i></span><div class="no">04</div><div><h3>Speed and Love</h3><p>Esther Yu &amp; He Yu · “GILAKKK SEGACOR INI!!!!”</p></div><div class="views"><b>967 RB</b><small>views TikTok</small></div></div>
+    </div>
+    <div class="chips" style="margin-top:26px"><span class="chip">Nonton resmi di:</span><a class="chip" href="https://www.youku.com" target="_blank" rel="noopener">Youku ↗</a><a class="chip" href="https://www.netflix.com" target="_blank" rel="noopener">Netflix ↗</a><a class="chip" href="https://www.iqiyi.com" target="_blank" rel="noopener">iQIYI ↗</a><a class="chip" href="https://wetv.vip" target="_blank" rel="noopener">WeTV ↗</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">Bisnis &amp; Kerjasama</div>
+    <h2>Buat brand &amp; kamu yang mau order</h2>
+    <p class="sub">&nbsp;</p>
+    <div class="biz">
+      <div style="font-size:32px">🤝</div>
+      <h3 style="font-size:22px;margin-top:8px">Paid promote, endorse &amp; order</h3>
+      <p>Penonton Piee adalah komunitas Cdrama yang loyal dan aktif di TikTok &amp; Instagram. Untuk kerjasama bisnis dan pemesanan, langsung chat WhatsApp Piee atau DM ke Instagram.</p>
+      <a class="btn" href="https://wa.me/6281271491328?text=Halo%20Piee%2C%20saya%20mau%20tanya%20soal%20kerjasama%20bisnis%20(paid%20promote%2Fendorse)" target="_blank" rel="noopener" style="background:#25D366;color:#fff">Chat WhatsApp Piee →</a>
+      <div style="margin-top:14px"><a href="https://www.instagram.com/crynxpiee" target="_blank" rel="noopener" style="color:var(--rose);font-weight:700">atau DM @crynxpiee →</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Website Piee 🦋 (@crynxpiee) — konten edit milik @crynxpiee, jangan reupload.<br>
+    Project by <a href="https://wa.me/6282117488321?text=Halo%20B%26Z%2C%20saya%20mau%20page%20seperti%20punya%20%40crynxpiee" target="_blank" rel="noopener">B&amp;Z Web Studio</a>
+  </div>
+</footer>
+<script>
+(function(){
+  var front=document.getElementById('bfly-layer'), back=document.getElementById('bfly-back'), pill=document.getElementById('catchpill');
+  var phrases=['Gagal move on! 😭','Greenflag parah! 💚','Nyesek banget… 🥹','Baper maksimal! 🤍','Plot twist! 😱','Cowo terhijau! 🫢','Auto rewatch!','Xiwei cantik banget! ✨','Pak duda idaman! 😭','Salah cari musuh! 😭'];
+  var sparks=['✦','🤍','✨','💗','✦'];
+  var gx=0, gy=0, gatherUntil=0, wasGathering=false, caught=0, flies=[];
+  function DW(){return document.documentElement.scrollWidth}
+  function DH(){return document.documentElement.scrollHeight}
+  addEventListener('pointerdown',function(e){gx=e.pageX;gy=e.pageY;gatherUntil=performance.now()+2400},{passive:true});
+  addEventListener('pointermove',function(e){
+    for(var i=0;i<flies.length;i++){var f=flies[i]; if(f.held&&f.drag){
+      if(Math.abs(e.pageX-f.drag.sx)+Math.abs(e.pageY-f.drag.sy)>10) f.drag.moved=true;
+      if(f.drag.moved){ f.x=e.pageX-f.drag.dx; f.y=e.pageY-f.drag.dy; }
+    }}
+  },{passive:true});
+  addEventListener('pointerup',function(e){
+    for(var i=0;i<flies.length;i++){var f=flies[i]; if(f.held){
+      if(f.drag&&f.drag.moved){ f.baseY=f.y; f.phase=-f.x*f.freq; }
+      else catchFly(f,e.pageX,e.pageY);
+      f.held=false; f.drag=null;
+    }}
+  });
+  function newPath(f){
+    f.baseY=DH()*(.05+Math.random()*.88);
+    f.amp=60+Math.random()*75;
+    f.freq=6.283/(750+Math.random()*420);
+    f.speed=1.6+Math.random()*1.4;
+    f.phase=-f.x*f.freq;
+  }
+  function setDepth(f,isBack){
+    f.back=isBack;
+    f.el.classList.toggle('back',isBack);
+    f.el.style.fontSize=(isBack? 21+Math.random()*9 : 34+Math.random()*17)+'px';
+    (isBack? back : front).appendChild(f.el);
+  }
+  function spawn(){
+    var el=document.createElement('span'); el.className='fly'; el.innerHTML='<span class="w">🦋</span>'; el.style.touchAction='none';
+    var f={el:el,x:Math.random()*DW()*.9+20, y:200, vx:0, vy:0, s:Math.random()*6.28, dir:Math.random()<.5?-1:1, r:46+flies.length*26, ai:Math.random()*6.28, as:.010+Math.random()*.014, back:false, baseY:0, amp:80, freq:.006, phase:0, speed:2, held:false, drag:null};
+    newPath(f); f.y=f.baseY;
+    el.addEventListener('pointerdown',function(e){
+      if(f.back) setDepth(f,false);
+      f.held=true; f.drag={dx:e.pageX-f.x, dy:e.pageY-f.y, sx:e.pageX, sy:e.pageY, moved:false};
+    });
+    flies.push(f); setDepth(f, Math.random()<.4);
+  }
+  function catchFly(f,x,y){
+    caught++; pill.textContent='🦋 '+caught+' tertangkap!';
+    for(var i=0;i<9;i++){var b=document.createElement('span');b.className='burst';b.textContent=sparks[i%sparks.length];b.style.left=x+'px';b.style.top=y+'px';document.body.appendChild(b);
+      var a=Math.random()*6.28,d=44+Math.random()*60;
+      b.animate([{transform:'translate(-50%,-50%) scale(1)',opacity:1},{transform:'translate('+(Math.cos(a)*d-7)+'px,'+(Math.sin(a)*d-24)+'px) scale(.4)',opacity:0}],{duration:650+Math.random()*300,easing:'cubic-bezier(.17,.67,.35,1)'}).onfinish=(function(el){return function(){el.remove()}})(b);}
+    var p=document.createElement('div');p.className='phrase';p.textContent=phrases[Math.floor(Math.random()*phrases.length)];p.style.left=x+'px';p.style.top=(y-34)+'px';document.body.appendChild(p);
+    p.animate([{transform:'translate(-50%,-50%) scale(.7)',opacity:0},{transform:'translate(-50%,-90%) scale(1.05)',opacity:1,offset:.25},{transform:'translate(-50%,-190%) scale(1)',opacity:0}],{duration:1500,easing:'ease-out'}).onfinish=function(){p.remove()};
+    f.x = f.dir>0? -70 : DW()+70; f.baseY=Math.max(60,Math.min(DH()-60,y)); f.phase=-f.x*f.freq; gatherUntil=0;
+  }
+  for(var i=0;i<10;i++) spawn();
+  /* perched butterflies: draggable */
+  document.querySelectorAll('.perch').forEach(function(el){
+    el.style.pointerEvents='auto'; el.style.cursor='grab'; el.style.touchAction='none';
+    el.addEventListener('pointerdown',function(e){
+      e.stopPropagation();
+      var r=el.getBoundingClientRect(), px=r.left+scrollX, py=r.top+scrollY;
+      document.body.appendChild(el);
+      el.style.position='absolute'; el.style.left=px+'px'; el.style.top=py+'px'; el.style.right='auto'; el.style.zIndex=45; el.style.cursor='grabbing';
+      var ox=e.pageX-px, oy=e.pageY-py;
+      function mv(ev){ el.style.left=(ev.pageX-ox)+'px'; el.style.top=(ev.pageY-oy)+'px'; }
+      function up(){ removeEventListener('pointermove',mv); removeEventListener('pointerup',up); el.style.cursor='grab'; }
+      addEventListener('pointermove',mv); addEventListener('pointerup',up);
+    });
+  });
+  var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function tick(){
+    var now=performance.now(), gathering=now<gatherUntil, W=DW(), H=DH();
+    if(wasGathering && !gathering){ for(var j=0;j<flies.length;j++){ if(!flies[j].held){ flies[j].baseY=flies[j].y; flies[j].phase=-flies[j].x*flies[j].freq; } } }
+    wasGathering=gathering;
+    for(var i=0;i<flies.length;i++){var f=flies[i];
+      if(f.held){ f.el.style.transform='translate('+f.x+'px,'+f.y+'px)'; continue; }
+      if(gathering){
+        f.ai+=f.as*2.4;
+        var px=gx+Math.cos(f.ai)*f.r, py=gy+Math.sin(f.ai*1.2)*f.r*.72;
+        f.vx+=(px-f.x)*.03; f.vy+=(py-f.y)*.03; f.vx*=.88; f.vy*=.88;
+        var sp=Math.sqrt(f.vx*f.vx+f.vy*f.vy); if(sp>8){f.vx*=8/sp;f.vy*=8/sp;}
+        f.x+=f.vx; f.y+=f.vy;
+        f.el.style.transform='translate('+f.x+'px,'+f.y+'px) rotate('+(f.vx*4)+'deg)';
+      } else {
+        f.x+=f.dir*f.speed;
+        f.y=f.baseY+Math.sin(f.x*f.freq+f.phase)*f.amp+Math.sin(now/140+f.s)*5;
+        var slope=Math.cos(f.x*f.freq+f.phase)*f.amp*f.freq;
+        var rot=Math.max(-32,Math.min(32, Math.atan(slope)*f.dir*40));
+        if(f.dir>0 && f.x>W+70){ f.x=-70; newPath(f); if(Math.random()<.35) setDepth(f,!f.back); }
+        if(f.dir<0 && f.x<-70){ f.x=W+70; newPath(f); if(Math.random()<.35) setDepth(f,!f.back); }
+        f.el.style.transform='translate('+f.x+'px,'+f.y+'px) rotate('+rot+'deg) scaleX('+f.dir+')';
+      }
+    }
+    if(!reduced) requestAnimationFrame(tick);
+  }
+  tick();
+})();
+</script>
+</body>
+</html>
